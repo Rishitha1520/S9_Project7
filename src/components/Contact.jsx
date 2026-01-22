@@ -25,10 +25,10 @@ function Contact() {
 
                     <div className="info-section">
                          
-                        <p><span>ID Number:</span> 2500030161</p>
-                        <p><span>Name:</span> Sameen</p>
-                        <p><span>Phone:</span> 9059xxxxxx</p>
-                        <p><span>Email:</span> sameen@gmail.com</p>
+                        <p><span>ID Number:</span> 2500032077</p>
+                        <p><span>Name:</span> Rishitha</p>
+                        <p><span>Phone:</span> 8050xxxxxx</p>
+                        <p><span>Email:</span> rishitha@gmail.com</p>
                         <p><span>Address:</span> Guntur , Andhra Pradesh</p>
                         <p><span>Department:</span> CSE</p>
                         <p><span>College:</span>KL UNIVERSITY</p>
